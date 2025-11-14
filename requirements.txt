@@ -1,0 +1,41 @@
+# ==== Core Python & Utils ====
+numpy
+pandas
+pyarrow
+scikit-learn
+scipy
+matplotlib
+seaborn
+plotly
+
+# ==== Text Processing ====
+
+# ==== Optional: BERT/Transformers Encoder ====
+
+
+# ==== Deep Learning (CPU version) ====
+torch
+
+
+# ==== FastAPI (Serving Layer) ====
+fastapi
+uvicorn[standard]
+pydantic
+# ==== MLOps ====
+
+# ==== Testing ====
+pytest
+pytest-cov
+
+# ==== Monitoring ====
+
+# ==== Distributed Serving / Inference ====
+
+# ==== Logging / Observability ====
+
+
+# ==== API Gateway / Auth (if needed) ====
+
+# ==== Jupyter ====
+jupyter
+ipykernel
